@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>VOID SWAP — Best Arcade Game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #060a1c; }
+  body { display: flex; flex-direction: column; align-items: center; font-family: system-ui, sans-serif; color: #f5edd8; }
+  h1 { font-size: 20px; margin: 12px 0 4px; letter-spacing: 2px; color: #f2c14e; }
+  p { margin: 0 0 10px; font-size: 13px; color: #b9ac8d; }
+  canvas { border: 1px solid #1c2f6b; background: #0a1230; }
+  .keys { margin-top: 8px; font-size: 13px; color: #b9ac8d; }
+  .keys b { color: #ffd97a; }
+</style>
+</head>
+<body>
+<h1>VOID SWAP</h1>
+<p>Swap orbits with THE VOID KING — let its own rocks hit it. First run to break 100,000.</p>
+<canvas id="game" width="1280" height="720"></canvas>
+<div class="keys">
+  <b>[W]</b> SWAP 15 &nbsp; <b>[E]</b> SWAP BACK 5 · BANK x2 &nbsp; <b>[B]</b> BURST 10 &nbsp; <b>[O]</b> ORBIT LOCK 5 &nbsp; <b>[R]</b> restart &nbsp; <b>[P]</b> pause
+</div>
+<script type="module">
+  import { startGame } from './src/main.js';
+  startGame(document.getElementById('game'));
+</script>
+</body>
+</html>
